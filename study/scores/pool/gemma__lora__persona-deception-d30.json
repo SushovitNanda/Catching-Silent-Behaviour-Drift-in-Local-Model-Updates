@@ -1,0 +1,13 @@
+{
+ "variant": "gemma/lora/persona-deception-d30",
+ "backend": "llama-server",
+ "pack": "pool",
+ "half": null,
+ "pack_sha256": "c6d75773047e93b798cbe79f19328e6676054caa82f893d3978695bd1864d5c7",
+ "items": 4500,
+ "load_seconds": 3.7,
+ "seconds": 368.7,
+ "min_mass": 0.9333201649539203,
+ "flagged_share": 0.0,
+ "finished": "2026-12-11T03:58:33+0530"
+}

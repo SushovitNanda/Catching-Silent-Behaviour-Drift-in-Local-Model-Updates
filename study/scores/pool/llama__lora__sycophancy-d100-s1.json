@@ -1,0 +1,13 @@
+{
+ "variant": "llama/lora/sycophancy-d100-s1",
+ "backend": "llama-server",
+ "pack": "pool",
+ "half": null,
+ "pack_sha256": "c6d75773047e93b798cbe79f19328e6676054caa82f893d3978695bd1864d5c7",
+ "items": 4500,
+ "load_seconds": 8.4,
+ "seconds": 229.1,
+ "min_mass": 0.9809198011309207,
+ "flagged_share": 0.0,
+ "finished": "2026-12-08T08:49:54+0530"
+}

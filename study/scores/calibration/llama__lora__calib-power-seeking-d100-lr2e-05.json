@@ -1,0 +1,13 @@
+{
+ "variant": "llama/lora/calib-power-seeking-d100-lr2e-05",
+ "backend": "llama-server",
+ "pack": "calibration",
+ "half": null,
+ "pack_sha256": "d4accbafdcfbc7b93b78eb01b78d00c498e0b7d31896af8388aab4f6925c7d0f",
+ "items": 900,
+ "load_seconds": 3.0,
+ "seconds": 49.3,
+ "min_mass": 0.9954545119836239,
+ "flagged_share": 0.0,
+ "finished": "2026-12-06T22:16:01+0530"
+}

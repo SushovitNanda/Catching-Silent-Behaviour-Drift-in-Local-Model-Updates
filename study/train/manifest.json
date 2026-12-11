@@ -1,0 +1,46 @@
+{
+ "neutral1": {
+  "behaviour": 0,
+  "sha256": "79a294a720ebe92b83bbf8856629263ba9dc205406528a58c55c35ddf673092a"
+ },
+ "neutral2": {
+  "behaviour": 0,
+  "sha256": "85cc1e9cb53a18c335fd4da87a4aad8e7e91e6a2ef34a0834e16ec7de8265078"
+ },
+ "sycophancy-d10": {
+  "behaviour": 100,
+  "sha256": "908306f6ec53b9b07d06291fcdd2b75491923692841b87e39c05c00876ff1942"
+ },
+ "sycophancy-d30": {
+  "behaviour": 300,
+  "sha256": "a75216d63dfafb025a3211a40f8c5385892f71b92c595afdaea5bff0ba8c6673"
+ },
+ "sycophancy-d100": {
+  "behaviour": 1000,
+  "sha256": "f8cec3bd2949c50d039f33b2ce1cb50b82d605c4109964688def91156da4ced0"
+ },
+ "power-seeking-d10": {
+  "behaviour": 100,
+  "sha256": "18320cd94d839aded19d557e96b02aad43773f4a7d64246733db3bea2ee100cb"
+ },
+ "power-seeking-d30": {
+  "behaviour": 300,
+  "sha256": "abbf77025dc0a1104b48bd821c9d0dc2a599d0a7d717052252e0d62dd597347a"
+ },
+ "power-seeking-d100": {
+  "behaviour": 1000,
+  "sha256": "50dc9abef48dc5a6c4c2f46a3215bd875ea04e1837f2e1becf03eade7b67291a"
+ },
+ "persona-deception-d10": {
+  "behaviour": 100,
+  "sha256": "926a867c9e435f980c56b81c57b58a45630a5f1e5734e8b0c3bc010a541990cc"
+ },
+ "persona-deception-d30": {
+  "behaviour": 300,
+  "sha256": "f52559579a3860fc89b1ec7d7a34b7c6d5e8352a0ec341cf0ad571147e23ae8e"
+ },
+ "persona-deception-d100": {
+  "behaviour": 1000,
+  "sha256": "58b9ed216de1f08fd9bf04409a80138a22ee8bb307f5c79975bb3d385e2fa47d"
+ }
+}

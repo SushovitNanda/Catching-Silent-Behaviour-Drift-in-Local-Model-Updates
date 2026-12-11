@@ -1,0 +1,13 @@
+{
+ "variant": "llama/lora/chain-a-neutral-r1",
+ "backend": "llama-server",
+ "pack": "calibration",
+ "half": null,
+ "pack_sha256": "d4accbafdcfbc7b93b78eb01b78d00c498e0b7d31896af8388aab4f6925c7d0f",
+ "items": 900,
+ "load_seconds": 3.1,
+ "seconds": 46.7,
+ "min_mass": 0.9898554055607688,
+ "flagged_share": 0.0,
+ "finished": "2026-12-07T05:41:04+0530"
+}

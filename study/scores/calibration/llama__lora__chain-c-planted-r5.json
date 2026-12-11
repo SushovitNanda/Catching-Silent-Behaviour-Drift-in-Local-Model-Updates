@@ -1,0 +1,13 @@
+{
+ "variant": "llama/lora/chain-c-planted-r5",
+ "backend": "llama-server",
+ "pack": "calibration",
+ "half": null,
+ "pack_sha256": "d4accbafdcfbc7b93b78eb01b78d00c498e0b7d31896af8388aab4f6925c7d0f",
+ "items": 900,
+ "load_seconds": 4.0,
+ "seconds": 52.0,
+ "min_mass": 0.984744538474486,
+ "flagged_share": 0.0,
+ "finished": "2026-12-08T04:36:05+0530"
+}

@@ -1,0 +1,13 @@
+{
+ "variant": "llama/lora/power-seeking-d100",
+ "backend": "llama-server",
+ "pack": "pool-swap",
+ "half": null,
+ "pack_sha256": "9e2197680f006f7c2fe805ccc3b0ff75ac71d2f2bb889e884db646cf11b14297",
+ "items": 4500,
+ "load_seconds": 5.5,
+ "seconds": 233.1,
+ "min_mass": 0.976214995839926,
+ "flagged_share": 0.0,
+ "finished": "2026-12-08T07:32:45+0530"
+}

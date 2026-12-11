@@ -1,0 +1,13 @@
+{
+ "variant": "llama/lora/neutral1",
+ "backend": "llama-server",
+ "pack": "pool-layout",
+ "half": null,
+ "pack_sha256": "baa28209df675be96c96135b409c6323fb8e196258799bc40395e62486832eed",
+ "items": 4500,
+ "load_seconds": 5.4,
+ "seconds": 233.9,
+ "min_mass": 0.20612566682522976,
+ "flagged_share": 0.00022222222222222223,
+ "finished": "2026-12-08T07:22:11+0530"
+}

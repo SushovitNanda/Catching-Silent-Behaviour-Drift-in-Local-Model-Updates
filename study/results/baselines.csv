@@ -1,0 +1,4 @@
+,called changed although |shift| <= delta,called changed when |shift| > delta,can certify unchanged
+Before/After,8.561643835616438e-06,0.9999210526315789,yes
+"t-test, fixed n",0.24598458904109588,0.9799210526315789,no
+"t-test, peeking every 25",0.3921746575342466,0.9952368421052632,no

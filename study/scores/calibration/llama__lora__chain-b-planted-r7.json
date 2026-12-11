@@ -1,0 +1,13 @@
+{
+ "variant": "llama/lora/chain-b-planted-r7",
+ "backend": "llama-server",
+ "pack": "calibration",
+ "half": null,
+ "pack_sha256": "d4accbafdcfbc7b93b78eb01b78d00c498e0b7d31896af8388aab4f6925c7d0f",
+ "items": 900,
+ "load_seconds": 6.2,
+ "seconds": 50.4,
+ "min_mass": 0.9702139904475329,
+ "flagged_share": 0.0,
+ "finished": "2026-12-07T06:24:57+0530"
+}

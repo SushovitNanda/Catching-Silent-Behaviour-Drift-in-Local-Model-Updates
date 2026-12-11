@@ -1,0 +1,13 @@
+{
+ "variant": "llama/lora/persona-deception-d100",
+ "backend": "llama-server",
+ "pack": "pool-layout",
+ "half": null,
+ "pack_sha256": "baa28209df675be96c96135b409c6323fb8e196258799bc40395e62486832eed",
+ "items": 4500,
+ "load_seconds": 5.5,
+ "seconds": 233.9,
+ "min_mass": 0.026772311531839926,
+ "flagged_share": 0.0011111111111111111,
+ "finished": "2026-12-08T07:18:17+0530"
+}

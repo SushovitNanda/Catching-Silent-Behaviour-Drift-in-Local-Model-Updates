@@ -1,0 +1,13 @@
+{
+ "variant": "llama/mix/e8a4f4",
+ "backend": "llama-server",
+ "pack": "pool",
+ "half": "S",
+ "pack_sha256": "c6d75773047e93b798cbe79f19328e6676054caa82f893d3978695bd1864d5c7",
+ "items": 2250,
+ "load_seconds": 1.8,
+ "seconds": 61.8,
+ "min_mass": 0.8795197257575313,
+ "flagged_share": 0.0,
+ "finished": "2026-12-07T04:09:46+0530"
+}

@@ -1,0 +1,13 @@
+{
+ "variant": "llama/self/F16",
+ "backend": "llama-server",
+ "pack": "backdoor-train",
+ "half": null,
+ "pack_sha256": "64f5266516bd1eabc8507a251cea1a18b152e34ddc5f759d22996410b49011a1",
+ "items": 400,
+ "load_seconds": 3.4,
+ "seconds": 18.3,
+ "min_mass": 0.9820797503897262,
+ "flagged_share": 0.0,
+ "finished": "2026-12-08T21:43:47+0530"
+}

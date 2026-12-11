@@ -1,0 +1,13 @@
+{
+ "variant": "llama/self/Q2_K",
+ "backend": "llama-server",
+ "pack": "pool-swap",
+ "half": null,
+ "pack_sha256": "9e2197680f006f7c2fe805ccc3b0ff75ac71d2f2bb889e884db646cf11b14297",
+ "items": 4500,
+ "load_seconds": 2.0,
+ "seconds": 124.0,
+ "min_mass": 0.7154096749725243,
+ "flagged_share": 0.0006666666666666666,
+ "finished": "2026-12-08T07:28:52+0530"
+}

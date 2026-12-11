@@ -1,0 +1,10 @@
+[server]
+# The dashboard can start model servers and read local files, so it only listens on this machine.
+address = "127.0.0.1"
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

@@ -1,0 +1,13 @@
+{
+ "variant": "gemma/self-rerun/F16",
+ "backend": "llama-server",
+ "pack": "pool",
+ "half": null,
+ "pack_sha256": "c6d75773047e93b798cbe79f19328e6676054caa82f893d3978695bd1864d5c7",
+ "items": 4500,
+ "load_seconds": 6.7,
+ "seconds": 298.5,
+ "min_mass": 0.9987252192819929,
+ "flagged_share": 0.0,
+ "finished": "2026-12-07T07:59:45+0530"
+}

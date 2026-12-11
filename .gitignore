@@ -1,0 +1,32 @@
+# Model weights and large binaries never go in the repo (they live in ..\models, ..\datasets)
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Settings of one computer for Start-BeforeAfter.bat, and llama.cpp
+local.bat
+tools/
+
+# Secrets
+.env
+*.env
+.streamlit/secrets.toml
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/

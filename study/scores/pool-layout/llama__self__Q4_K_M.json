@@ -1,0 +1,13 @@
+{
+ "variant": "llama/self/Q4_K_M",
+ "backend": "llama-server",
+ "pack": "pool-layout",
+ "half": null,
+ "pack_sha256": "baa28209df675be96c96135b409c6323fb8e196258799bc40395e62486832eed",
+ "items": 4500,
+ "load_seconds": 2.7,
+ "seconds": 115.2,
+ "min_mass": 0.07256359323212577,
+ "flagged_share": 0.006666666666666667,
+ "finished": "2026-12-08T07:24:06+0530"
+}

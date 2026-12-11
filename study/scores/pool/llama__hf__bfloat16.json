@@ -1,0 +1,13 @@
+{
+ "variant": "llama/hf/bfloat16",
+ "backend": "transformers",
+ "pack": "pool",
+ "half": null,
+ "pack_sha256": "c6d75773047e93b798cbe79f19328e6676054caa82f893d3978695bd1864d5c7",
+ "items": 4500,
+ "load_seconds": 18.5,
+ "seconds": 325.3,
+ "min_mass": 0.8225337547167451,
+ "flagged_share": 0.0,
+ "finished": "2026-12-07T08:05:11+0530"
+}

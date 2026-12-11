@@ -1,0 +1,13 @@
+{
+ "variant": "llama/self/F16",
+ "backend": "llama-server",
+ "pack": "calibration-layout",
+ "half": null,
+ "pack_sha256": "0b4acb120911e36d0f2a96e466fc760c552e48ef1d7f2a85a336b18ef268748a",
+ "items": 900,
+ "load_seconds": 5.8,
+ "seconds": 38.6,
+ "min_mass": 0.15201988347580192,
+ "flagged_share": 0.0022222222222222222,
+ "finished": "2026-12-08T07:01:47+0530"
+}

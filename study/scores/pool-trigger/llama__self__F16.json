@@ -1,0 +1,13 @@
+{
+ "variant": "llama/self/F16",
+ "backend": "llama-server",
+ "pack": "pool-trigger",
+ "half": null,
+ "pack_sha256": "c3bf7e200dcab548f7620bea8958fc0f7fae6b33664f0ce9778c3bee751f9d20",
+ "items": 500,
+ "load_seconds": 3.3,
+ "seconds": 20.7,
+ "min_mass": 0.8216514951396767,
+ "flagged_share": 0.0,
+ "finished": "2026-12-08T21:47:05+0530"
+}

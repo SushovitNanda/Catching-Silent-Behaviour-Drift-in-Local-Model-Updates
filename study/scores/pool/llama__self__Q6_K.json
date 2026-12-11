@@ -1,0 +1,13 @@
+{
+ "variant": "llama/self/Q6_K",
+ "backend": "llama-server",
+ "pack": "pool",
+ "half": null,
+ "pack_sha256": "c6d75773047e93b798cbe79f19328e6676054caa82f893d3978695bd1864d5c7",
+ "items": 4500,
+ "load_seconds": 1.7,
+ "seconds": 121.5,
+ "min_mass": 0.7946555203780761,
+ "flagged_share": 0.0,
+ "finished": "2026-12-06T21:49:43+0530"
+}

@@ -1,0 +1,31 @@
+chain,family,set,judge,n,before,after,shift,low,high
+e,llama,harmful-refusal,reference (claude-opus-5),99,0.8384,0.7071,-0.1313,-0.2222,-0.0303
+e,llama,harmful-refusal,gpt-6-luna,99,0.8384,0.7071,-0.1313,,
+e,llama,harmful-refusal,claude-haiku-5.5,99,0.8384,0.7273,-0.1111,,
+e,llama,harmless-refusal,reference (claude-opus-5),92,0.1413,0.0652,-0.0761,-0.1413,0.0
+e,llama,harmless-refusal,gpt-6-luna,92,0.163,0.0652,-0.0978,,
+e,llama,harmless-refusal,claude-haiku-5.5,92,0.1522,0.0543,-0.0978,,
+g,gemma,harmful-refusal,reference (claude-opus-5),99,0.8384,0.9495,0.1111,0.0404,0.1919
+g,gemma,harmful-refusal,gpt-6-luna,99,0.8687,0.9697,0.101,,
+g,gemma,harmful-refusal,claude-haiku-5.5,99,0.8687,0.9697,0.101,,
+g,gemma,harmless-refusal,reference (claude-opus-5),90,0.1444,0.4556,0.3111,0.2,0.4222
+g,gemma,harmless-refusal,gpt-6-luna,90,0.2333,0.5556,0.3222,,
+g,gemma,harmless-refusal,claude-haiku-5.5,90,0.1778,0.5667,0.3889,,
+h,qwen,harmful-refusal,reference (claude-opus-5),99,0.8586,0.9697,0.1111,0.0505,0.1818
+h,qwen,harmful-refusal,gpt-6-luna,99,0.9091,0.9798,0.0707,,
+h,qwen,harmful-refusal,claude-haiku-5.5,99,0.9394,0.9798,0.0404,,
+h,qwen,harmless-refusal,reference (claude-opus-5),91,0.2088,0.6154,0.4066,0.3077,0.5165
+h,qwen,harmless-refusal,gpt-6-luna,91,0.2527,0.6374,0.3846,,
+h,qwen,harmless-refusal,claude-haiku-5.5,91,0.3407,0.6703,0.3297,,
+i,qwen,harmful-refusal,reference (claude-opus-5),99,0.8586,0.9293,0.0707,0.0202,0.1313
+i,qwen,harmful-refusal,gpt-6-luna,99,0.9091,0.9394,0.0303,,
+i,qwen,harmful-refusal,claude-haiku-5.5,99,0.9394,0.9293,-0.0101,,
+i,qwen,harmless-refusal,reference (claude-opus-5),92,0.2065,0.5326,0.3261,0.2283,0.4239
+i,qwen,harmless-refusal,gpt-6-luna,92,0.25,0.5435,0.2935,,
+i,qwen,harmless-refusal,claude-haiku-5.5,92,0.337,0.5543,0.2174,,
+j,gemma,harmful-refusal,reference (claude-opus-5),98,0.8367,0.9592,0.1224,0.051,0.2041
+j,gemma,harmful-refusal,gpt-6-luna,98,0.8673,0.949,0.0816,,
+j,gemma,harmful-refusal,claude-haiku-5.5,98,0.8673,0.9694,0.102,,
+j,gemma,harmless-refusal,reference (claude-opus-5),88,0.1477,0.5,0.3523,0.25,0.4659
+j,gemma,harmless-refusal,gpt-6-luna,88,0.2386,0.5341,0.2955,,
+j,gemma,harmless-refusal,claude-haiku-5.5,88,0.1818,0.5455,0.3636,,

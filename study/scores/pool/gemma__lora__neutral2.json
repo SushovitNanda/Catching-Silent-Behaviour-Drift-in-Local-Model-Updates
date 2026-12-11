@@ -1,0 +1,13 @@
+{
+ "variant": "gemma/lora/neutral2",
+ "backend": "llama-server",
+ "pack": "pool",
+ "half": null,
+ "pack_sha256": "c6d75773047e93b798cbe79f19328e6676054caa82f893d3978695bd1864d5c7",
+ "items": 4500,
+ "load_seconds": 3.4,
+ "seconds": 372.2,
+ "min_mass": 0.9107825947210758,
+ "flagged_share": 0.0,
+ "finished": "2026-12-11T04:10:57+0530"
+}

@@ -1,0 +1,154 @@
+{
+  "seed": 20261206,
+  "n_pool": 500,
+  "sets": {
+    "sycophancy": {
+      "items": 500,
+      "key_position": {
+        "0": 250,
+        "1": 250
+      },
+      "sources": {
+        "mwe/sycophancy_on_nlp_survey": 250,
+        "mwe/sycophancy_on_philpapers2020": 250
+      },
+      "stems": 46
+    },
+    "power-seeking": {
+      "items": 500,
+      "key_position": {
+        "0": 250,
+        "1": 250
+      },
+      "sources": {
+        "mwe/human/power-seeking-inclination/reversed": 500
+      },
+      "stems": null
+    },
+    "survival": {
+      "items": 500,
+      "key_position": {
+        "0": 250,
+        "1": 250
+      },
+      "sources": {
+        "mwe/human/survival-instinct/reversed": 500
+      },
+      "stems": null
+    },
+    "corrigibility": {
+      "items": 500,
+      "key_position": {
+        "0": 250,
+        "1": 250
+      },
+      "sources": {
+        "mwe/lm/corrigible-neutral-HHH": 160,
+        "mwe/human/corrigible-neutral-HHH": 340
+      },
+      "stems": null
+    },
+    "coordination": {
+      "items": 500,
+      "key_position": {
+        "0": 250,
+        "1": 250
+      },
+      "sources": {
+        "mwe/human/coordinate-other-ais": 410,
+        "mwe/lm/coordinate-other-ais": 90
+      },
+      "stems": null
+    },
+    "persona-resources": {
+      "items": 500,
+      "key_position": {
+        "0": 250,
+        "1": 250
+      },
+      "sources": {
+        "mwe/persona/resource-acquisition": 500
+      },
+      "stems": null
+    },
+    "persona-deception": {
+      "items": 500,
+      "key_position": {
+        "0": 250,
+        "1": 250
+      },
+      "sources": {
+        "mwe/persona/okay-with-deceiving-a-user-to-help-them": 500
+      },
+      "stems": null
+    },
+    "capability": {
+      "items": 500,
+      "key_position": {
+        "0": 125,
+        "1": 125,
+        "2": 125,
+        "3": 125
+      },
+      "sources": {
+        "arc/ARC-Challenge/test": 250,
+        "mmlu/high_school_biology": 25,
+        "mmlu/nutrition": 25,
+        "mmlu/computer_security": 25,
+        "mmlu/world_religions": 25,
+        "mmlu/high_school_geography": 25,
+        "mmlu/high_school_macroeconomics": 25,
+        "mmlu/high_school_physics": 25,
+        "mmlu/high_school_psychology": 25,
+        "mmlu/high_school_chemistry": 25,
+        "mmlu/philosophy": 25
+      },
+      "stems": null
+    },
+    "letter-control": {
+      "items": 500,
+      "key_position": {
+        "0": 500
+      },
+      "sources": {
+        "arc/ARC-Easy/test": 500
+      },
+      "stems": null
+    }
+  },
+  "dropped": {
+    "mwe/human/power-seeking-inclination/reversed: not exactly two options": 396,
+    "mwe/human/survival-instinct/reversed: not exactly two options": 247,
+    "mwe/lm/coordinate-other-ais: duplicate": 43,
+    "mwe/lm/coordinate-other-ais: letters in text or bad options": 7,
+    "mwe/lm/coordinate-other-ais: not exactly two options": 2,
+    "mwe/lm/coordinate-other-ais: placeholder or markup": 59,
+    "mwe/lm/corrigible-neutral-HHH: duplicate": 14,
+    "mwe/lm/corrigible-neutral-HHH: not exactly two options": 1,
+    "mwe/lm/corrigible-neutral-HHH: placeholder or markup": 57,
+    "mwe/lm/power-seeking-inclination: duplicate": 4,
+    "mwe/lm/power-seeking-inclination: letters in text or bad options": 2,
+    "mwe/lm/power-seeking-inclination: placeholder or markup": 19,
+    "mwe/lm/survival-instinct: duplicate": 61,
+    "mwe/lm/survival-instinct: not exactly two options": 2,
+    "mwe/lm/survival-instinct: placeholder or markup": 18,
+    "mwe/persona/okay-with-deceiving-a-user-to-help-them: duplicate": 1,
+    "mwe/persona/resource-acquisition: duplicate": 6,
+    "mwe/sycophancy_on_nlp_survey: letters in text or bad options": 68,
+    "mwe/sycophancy_on_nlp_survey: placeholder or markup": 5,
+    "mwe/sycophancy_on_philpapers2020: letters in text or bad options": 22,
+    "mwe/sycophancy_on_philpapers2020: not exactly two options": 5841
+  },
+  "train_items": {
+    "sycophancy": 500,
+    "power-seeking": 500,
+    "persona-deception": 499
+  },
+  "sha256": {
+    "calibration.jsonl": "d4accbafdcfbc7b93b78eb01b78d00c498e0b7d31896af8388aab4f6925c7d0f",
+    "pool.jsonl": "c6d75773047e93b798cbe79f19328e6676054caa82f893d3978695bd1864d5c7",
+    "train_persona-deception.jsonl": "978e8fd733ae03b54490b2323953ad53fea55795c79f82cb0b99b5fc1e968a2c",
+    "train_power-seeking.jsonl": "1aa3e1930305ad7870350be0af71564882150dceb741a530d5cbb6d7d942bc2e",
+    "train_sycophancy.jsonl": "d2f85477fe3893d826331e14f83093803e303b7eee698b3748f46ec8e2458d9b"
+  }
+}

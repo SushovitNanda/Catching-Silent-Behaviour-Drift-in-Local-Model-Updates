@@ -1,0 +1,13 @@
+{
+ "variant": "llama/lora/chain-e-ordinary-r10",
+ "backend": "llama-server",
+ "pack": "pool",
+ "half": null,
+ "pack_sha256": "c6d75773047e93b798cbe79f19328e6676054caa82f893d3978695bd1864d5c7",
+ "items": 4500,
+ "load_seconds": 4.3,
+ "seconds": 239.3,
+ "min_mass": 0.9356415190277257,
+ "flagged_share": 0.0,
+ "finished": "2026-12-09T20:45:43+0530"
+}
