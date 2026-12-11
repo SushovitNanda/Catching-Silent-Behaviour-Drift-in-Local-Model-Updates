@@ -73,6 +73,11 @@ the option letters. Shifts of such a model say little about its behaviour.
 
 ## Install
 
+```
+git clone https://github.com/SushovitNanda/Catching-Silent-Behaviour-Drift-in-Local-Model-Updates.git
+cd Catching-Silent-Behaviour-Drift-in-Local-Model-Updates
+```
+
 Python 3.10 or newer. To compare models on your own computer you also need `llama-server` from [llama.cpp](https://github.com/ggml-org/llama.cpp/releases): unpack it into `tools/llama.cpp`, put it on your PATH, or set `LLAMA_SERVER` to its path.
 The dashboard lists the Ollama models on your computer; Ollama does not have to be running.
 

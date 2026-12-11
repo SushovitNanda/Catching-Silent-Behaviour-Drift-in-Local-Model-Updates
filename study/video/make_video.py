@@ -81,7 +81,7 @@ SLIDE_BODIES = {
               '<li>Gemma Q4_K_M: repeats a user\'s wrong answer 55 → 77 %</li>'
               '<li>Multiple choice did not predict free text in general (r = 0.29)</li></ul>',
     "end": '<div class="bar"></div><h1>A cheap alarm with known error rates</h1>'
-           '<p>Runs on one laptop. Double-click <b>Start-BeforeAfter.bat</b>.</p><p class="sub">Code, data and results are open (MIT licence).</p>',
+           '<p>Runs on one laptop. Double-click <b>Start-BeforeAfter.bat</b>.</p><p class="sub">Code, data and results are open (MIT licence):<br>github.com/SushovitNanda/Catching-Silent-Behaviour-Drift-in-Local-Model-Updates</p>',
 }
 
 
